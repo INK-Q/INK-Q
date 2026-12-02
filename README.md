@@ -20,3 +20,7 @@ Computer Science PhD student focused on **Multimodal Learning** and **Affective 
 | :--- | :--- |
 | **[agy-fast](https://github.com/INK-Q/agy-fast)** | Non-invasive MCP accelerator plugin for Google Antigravity — cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) |
 | **[claude-code-switcher](https://github.com/INK-Q/claude-code-switcher)** | Global Node.js CLI for fast switching of Claude Code environment configurations |
+
+#### 📫 Contact
+
+- **Email**: [inkwhite10000@gmail.com](mailto:inkwhite10000@gmail.com)
